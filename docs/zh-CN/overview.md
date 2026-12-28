@@ -1,5 +1,10 @@
 # 产品概览
 
+**[查看完整图文页面 →](https://team-fabr.github.io/fabr/overview.html)**
+
+文档网站提供完整目录、页面跳转与中英文切换。
+
+
 [English](../en/overview.md) | [首页](../../README.zh-CN.md)
 
 Fabr 面向企业研发团队，将 AI 引入需求、设计、编码、测试和交付过程，并通过深度记忆帮助 AI 理解工作背景和历史决策。

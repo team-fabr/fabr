@@ -1,5 +1,10 @@
 # 文档与反馈
 
+**[查看完整图文页面 →](https://team-fabr.github.io/fabr/support.html)**
+
+文档网站提供完整目录、页面跳转与中英文切换。
+
+
 [English](../en/support.md) | [首页](../../README.zh-CN.md)
 
 如果发现文档错误或希望提出改进建议，请通过 [GitHub Issues](https://github.com/team-fabr/fabr/issues) 告诉我们。

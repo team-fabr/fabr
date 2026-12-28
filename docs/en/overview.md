@@ -1,5 +1,10 @@
 # Product overview
 
+**[Open the full illustrated page →](https://team-fabr.github.io/fabr/overview-en.html)**
+
+The website provides navigation to the complete documentation and language switching.
+
+
 [简体中文](../zh-CN/overview.md) | [Home](../../README.md)
 
 Fabr brings AI into enterprise software development, from requirements and design through coding, testing, and delivery. Deep Memory helps AI understand the context and decisions behind the work.

@@ -1,5 +1,10 @@
 # 深度记忆
 
+**[查看完整图文页面 →](https://team-fabr.github.io/fabr/memory.html)**
+
+文档网站提供完整目录、页面跳转与中英文切换。
+
+
 [English](../en/deep-memory.md) | [首页](../../README.zh-CN.md)
 
 研发工作中的需求、讨论、方案和决策相互关联。随着项目推进，团队需要在新的工作中重新找到并理解这些背景。
