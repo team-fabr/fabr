@@ -20,3 +20,7 @@ This repository is the official home for Fabr product documentation and public r
 ## About Fabr
 
 Fabr is proprietary commercial software. Its product source code is not distributed in this repository. The availability and use of Fabr are subject to the applicable agreements and terms.
+
+## Documentation website
+
+Browse the [English documentation](https://team-fabr.github.io/fabr/index-en.html) or [中文文档](https://team-fabr.github.io/fabr/). The site includes product information, Deep Memory, a development case, and our LongMemEval-S research report.

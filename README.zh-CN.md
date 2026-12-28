@@ -20,3 +20,7 @@
 ## 关于 Fabr
 
 Fabr 是闭源商业软件，本仓库不提供产品源代码。Fabr 的获取和使用以适用的协议和条款为准。
+
+## 文档网站
+
+访问[中文文档](https://team-fabr.github.io/fabr/)或 [English documentation](https://team-fabr.github.io/fabr/index-en.html)，浏览产品介绍、深度记忆、研发案例与 LongMemEval-S 研究报告。
