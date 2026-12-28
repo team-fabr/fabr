@@ -18,6 +18,12 @@ The documentation site provides navigation and language switching throughout. Go
 | Memory evaluation | [LongMemEval-S](https://team-fabr.github.io/fabr/benchmark-en.html) | Results, comparison conditions, and research reports. |
 | Support | [Help and feedback](https://team-fabr.github.io/fabr/support-en.html) | Documentation feedback and customer support. |
 
+## 🏆 LongMemEval-S: first among systems compared in the report
+
+Fabr ranks first among the five memory systems compared in the report, with **98.0% aggregated accuracy**. This combines the best full run with selective retests; models and grading conditions differ.
+
+**[Explore the benchmark →](https://team-fabr.github.io/fabr/benchmark-en.html)**
+
 ## About the evaluation
 
 The LongMemEval-S **98% aggregates the best full run with selective retests of missed questions**; it is not a single independent full-run score. Systems used different answer models and grading conditions. See the [evaluation](https://team-fabr.github.io/fabr/benchmark-en.html) for details.

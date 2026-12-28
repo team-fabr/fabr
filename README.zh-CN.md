@@ -18,6 +18,12 @@
 | 长期记忆评测 | [LongMemEval-S](https://team-fabr.github.io/fabr/benchmark.html) | 查看成绩口径、对比条件及原始研究报告。 |
 | 支持与反馈 | [帮助中心](https://team-fabr.github.io/fabr/support.html) | 了解如何提交文档问题和联系客户支持。 |
 
+## 🏆 LongMemEval-S：报告对比中排名第一
+
+Fabr 在报告比较的五套记忆系统中，以 **98.0% 汇总准确率**排名第一。该成绩汇总最佳完整运行与选择性错题复测；各系统模型和判分条件不同。
+
+**[查看 Benchmark 报告 →](https://team-fabr.github.io/fabr/benchmark.html)**
+
 ## 关于评测
 
 LongMemEval-S 报告中的 **98% 是最佳完整运行与错题选择性复测的汇总结果**，不是单次独立完整运行成绩。对比系统的答题模型和判分条件不同。完整条件与原始报告见[评测页面](https://team-fabr.github.io/fabr/benchmark.html)。
