@@ -1,0 +1,18 @@
+name: Documentation feedback / 文档反馈
+description: Report a documentation issue or suggest an improvement / 报告文档问题或提出建议
+body:
+  - type: markdown
+    attributes:
+      value: 'Issues are public. Please do not include credentials, customer data, or other sensitive information. / Issue 公开可见，请勿提交凭据、客户数据或其他敏感信息。'
+  - type: textarea
+    id: page
+    attributes:
+      label: Page or link / 页面或链接
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback / 问题或建议
+    validations:
+      required: true
